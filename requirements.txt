@@ -1,0 +1,4 @@
+chainlit
+google-generativeai
+textblob
+python-dotenv

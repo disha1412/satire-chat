@@ -1,0 +1,25 @@
+/* User message bubbles */
+.chat-message.user {
+    background-color: #FFD700; /* golden yellow */
+    color: #333;
+    font-weight: bold;
+}
+
+/* Assistant message bubbles */
+.chat-message.assistant {
+    background-color: #FFEB99; /* light happy yellow */
+    color: #000;
+    font-style: italic;
+}
+
+/* Body font and spacing */
+body {
+    font-family: "Comic Sans MS", cursive;
+    line-height: 1.5;
+}
+
+/* Chat window rounded corners */
+.chat-message {
+    border-radius: 12px;
+    padding: 10px;
+}

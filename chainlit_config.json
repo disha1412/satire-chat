@@ -1,0 +1,12 @@
+{
+  "app_name": "Satire Chat",
+  "app_logo": "assets/Gemini_Generated_Image_1fjnmo1fjnmo1fjn.png",
+  "custom_css": "assets/css/custom.css",
+  "theme": {
+    "primaryColor": "#FFB347",
+    "backgroundColor": "#FFF8E7",
+    "secondaryBackgroundColor": "#FFF0C1",
+    "textColor": "#333333",
+    "font": "Comic Sans MS"
+  }
+}
